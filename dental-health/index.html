@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dental Health — стоматологія, Житомир</title>
+<style>
+  :root{
+    --bg:#f6f8f8; --card:#fff; --ink:#15202b; --muted:#5d6b78; --line:#e3e8ec;
+    --teal:#1c7c54; --teal-d:#156443; --teal-l:#e6f4ec; --gold:#f5b300;
+    --r:18px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;line-height:1.55;font-size:16px}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+
+  .demo{background:#15202b;color:#cfd8df;font-size:13px;text-align:center;padding:7px 12px}
+
+  header{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:17px;letter-spacing:-.01em}
+  .brand .mark{width:34px;height:34px;border-radius:10px;background:var(--teal);display:grid;place-items:center;color:#fff}
+  .brand .mark svg{width:20px;height:20px}
+  nav.top{display:flex;gap:26px;font-size:15px;color:var(--muted)}
+  nav.top a:hover{color:var(--ink)}
+  .call{display:inline-flex;align-items:center;gap:8px;background:var(--teal);color:#fff;font-weight:600;padding:10px 16px;border-radius:12px;font-size:15px;white-space:nowrap}
+  .call:hover{background:var(--teal-d)}
+  .call svg{width:16px;height:16px}
+
+  .hero{padding:64px 0 56px}
+  .hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+  .badge{display:inline-flex;align-items:center;gap:8px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 14px 6px 10px;font-size:14px;color:var(--muted)}
+  .stars{color:var(--gold);letter-spacing:1px;font-size:14px}
+  .badge b{color:var(--ink)}
+  h1{font-size:46px;line-height:1.1;letter-spacing:-.025em;margin:18px 0 16px}
+  h1 span{color:var(--teal)}
+  .lead{font-size:18px;color:var(--muted);max-width:520px}
+  .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:14px 20px;border-radius:14px;font-weight:600;font-size:16px}
+  .btn.pri{background:var(--teal);color:#fff}
+  .btn.pri:hover{background:var(--teal-d)}
+  .btn.sec{background:var(--card);border:1px solid var(--line)}
+  .btn.sec:hover{border-color:#c9d2d9}
+  .btn svg{width:18px;height:18px}
+
+  .hero-card{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:28px}
+  .doc{display:flex;gap:16px;align-items:center}
+  .avatar{width:72px;height:72px;border-radius:50%;background:var(--teal-l);color:var(--teal);display:grid;place-items:center;font-weight:700;font-size:24px;flex:none}
+  .doc h3{font-size:19px}
+  .doc p{color:var(--muted);font-size:15px}
+  .facts{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}
+  .fact{background:var(--bg);border-radius:14px;padding:14px}
+  .fact b{display:block;font-size:24px;letter-spacing:-.02em}
+  .fact span{font-size:14px;color:var(--muted)}
+
+  section{padding:64px 0}
+  .eyebrow{color:var(--teal);font-weight:700;font-size:13px;letter-spacing:.08em;text-transform:uppercase}
+  h2{font-size:34px;letter-spacing:-.02em;line-height:1.15;margin:8px 0 12px}
+  .sub{color:var(--muted);max-width:620px}
+
+  .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:32px}
+  .svc{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px}
+  .svc .ic{width:42px;height:42px;border-radius:12px;background:var(--teal-l);color:var(--teal);display:grid;place-items:center;margin-bottom:14px}
+  .svc .ic svg{width:22px;height:22px}
+  .svc h4{font-size:17px;margin-bottom:4px}
+  .svc p{font-size:14.5px;color:var(--muted)}
+
+  .kids{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .kids .wrap{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+  .list{display:grid;gap:12px;margin-top:22px}
+  .li{display:flex;gap:12px;align-items:flex-start}
+  .li i{flex:none;width:24px;height:24px;border-radius:50%;background:var(--teal);color:#fff;display:grid;place-items:center;font-style:normal;font-size:13px;margin-top:1px}
+  .kids-art{background:var(--teal-l);border-radius:24px;aspect-ratio:4/3;display:grid;place-items:center}
+  .kids-art svg{width:46%;height:auto;color:var(--teal)}
+
+  .reviews{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:32px}
+  .big{display:flex;align-items:center;gap:18px}
+  .big b{font-size:56px;letter-spacing:-.03em;line-height:1}
+  .big .stars{font-size:22px;color:var(--gold)}
+  .big span{color:var(--muted);display:block}
+
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:32px}
+  .step{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px}
+  .step .n{font-weight:700;color:var(--teal);font-size:14px}
+  .step h4{font-size:18px;margin:6px 0 4px}
+  .step p{color:var(--muted);font-size:15px}
+
+  .contacts{display:grid;grid-template-columns:1.1fr .9fr;gap:14px;margin-top:32px}
+  .box{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:26px}
+  .row{display:flex;gap:14px;padding:14px 0;border-bottom:1px solid var(--line)}
+  .row:last-child{border-bottom:0}
+  .row svg{width:22px;height:22px;color:var(--teal);flex:none;margin-top:2px}
+  .row small{display:block;color:var(--muted);font-size:13.5px}
+  .row a{font-weight:600}
+  table.hrs{width:100%;border-collapse:collapse;font-size:15.5px}
+  table.hrs td{padding:9px 0;border-bottom:1px solid var(--line)}
+  table.hrs td:last-child{text-align:right;font-weight:600}
+  table.hrs tr.off td{color:var(--muted)}
+  table.hrs tr:last-child td{border-bottom:0}
+
+  footer{padding:34px 0 90px;color:var(--muted);font-size:14px;text-align:center}
+
+  .mbar{display:none}
+
+  @media (max-width:900px){
+    nav.top{display:none}
+    .hero{padding:40px 0}
+    .hero .wrap,.kids .wrap,.contacts{grid-template-columns:1fr}
+    h1{font-size:36px}
+    .grid{grid-template-columns:1fr 1fr}
+    .steps{grid-template-columns:1fr}
+    .kids-art{display:none}
+    section{padding:48px 0}
+    h2{font-size:28px}
+  }
+  @media (max-width:560px){
+    header .call span{display:none}
+    header .call{padding:10px 12px}
+    .grid{grid-template-columns:1fr 1fr;gap:10px}
+    .svc{padding:16px}
+    .svc .ic{width:36px;height:36px;margin-bottom:10px}
+    .svc h4{font-size:15.5px}
+    .svc p{font-size:13.5px}
+    .big b{font-size:46px}
+    .mbar{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:9;gap:10px}
+    .mbar a{flex:1;justify-content:center}
+  }
+
+  .price{width:100%;border-collapse:collapse;font-size:15.5px;background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden}
+  .price td{padding:14px 18px;border-bottom:1px solid var(--line)}
+  .price td:last-child{text-align:right;font-weight:700;white-space:nowrap;color:var(--teal-d)}
+  .price tr:last-child td{border-bottom:0}
+  .note{margin-top:12px;font-size:14px;color:var(--muted)}
+</style>
+</head>
+<body>
+
+<div class="demo">Демо-версія сайту, підготовлена для Dental Health. Тексти й фото легко змінити.</div>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="#top"><span class="mark"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 5.2C10.6 3.9 8.9 3 7 3 4.2 3 2.5 5.2 2.5 8.2c0 2.3.8 4.3 1.6 6.6.7 2 1.2 4.2 1.8 6 .3.8.9 1.2 1.5 1.2.9 0 1.4-.7 1.7-1.7l.9-3.6c.3-1.2 1-1.9 2-1.9s1.7.7 2 1.9l.9 3.6c.3 1 .8 1.7 1.7 1.7.6 0 1.2-.4 1.5-1.2.6-1.8 1.1-4 1.8-6 .8-2.3 1.6-4.3 1.6-6.6C21.5 5.2 19.8 3 17 3c-1.9 0-3.6.9-5 2.2z"/></svg></span>Dental Health</a>
+    <nav class="top"><a href="#services">Послуги</a><a href="#feature">Ціни</a><a href="#reviews">Відгуки</a><a href="#contacts">Контакти</a></nav>
+    <a class="call" href="tel:+380770174770"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg><span>077 017 47 70</span></a>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap">
+      <div>
+        <span class="badge"><span class="stars">★★★★★</span><b>4,8</b> · 17 відгуків у Google</span>
+        <h1>Сучасна стоматологія <span>для всієї родини</span></h1>
+        <p class="lead">Брекети, вініри, імплантація, хірургія і дитячий прийом. Знімки ОПТГ і ТРГ робимо на місці, без поїздок в інші клініки.</p>
+        <div class="cta">
+          <a class="btn pri" href="tel:+380770174770"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg> Записатися на прийом</a>
+          <a class="btn sec" href="https://www.google.com/maps/search/?api=1&query=Dental+Health+%D0%A0%D0%B8%D1%85%D0%BB%D1%96%D0%BA%D0%B0+13+%D0%96%D0%B8%D1%82%D0%BE%D0%BC%D0%B8%D1%80" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg> Як дістатися</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="doc"><div class="avatar">DH</div><div><h3>Dental Health</h3><p>вул. Євгена Рихліка, 13</p></div></div>
+        <div class="facts"><div class="fact"><b>4,8</b><span>рейтинг у Google</span></div><div class="fact"><b>17</b><span>відгуків пацієнтів</span></div><div class="fact"><b>пн–пт</b><span>09:00–19:00</span></div><div class="fact"><b>сб</b><span>09:00–15:00</span></div></div>
+      </div>
+    </div>
+  </div>
+
+  <section id="services">
+    <div class="wrap">
+      <span class="eyebrow">Послуги</span>
+      <h2>Від огляду до імплантації</h2>
+      <p class="sub">Повний цикл лікування в одній клініці, з власною діагностикою.</p>
+      <div class="grid"><div class="svc"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h18M6 9v6M10 9v6M14 9v6M18 9v6"/></svg></div><h4>Ортодонтія</h4><p>Брекети для дітей і дорослих.</p></div><div class="svc"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4h12l-1.5 14a3 3 0 0 1-3 2.6h-3A3 3 0 0 1 7.5 18z"/><path d="M9 8h6"/></svg></div><h4>Вініри</h4><p>Рівна і світла усмішка.</p></div><div class="svc"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.5 5.5L20 9l-4 4 1 6-5-3-5 3 1-6-4-4 5.5-.5z"/></svg></div><h4>Реставрації</h4><p>Художнє відновлення зубів.</p></div><div class="svc"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10h16v4a8 8 0 0 1-16 0zM8 10V6M12 10V4M16 10V6"/></svg></div><h4>Ортопедія</h4><p>Коронки і протези.</p></div><div class="svc"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6l-1 6h-4zM10 9v12M14 9v12M8 14h8"/></svg></div><h4>Імплантація</h4><p>Надійне відновлення зубів.</p></div><div class="svc"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><path d="M12 8v8M8 12h8"/></svg></div><h4>Хірургія</h4><p>Делікатне видалення.</p></div><div class="svc"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8.5 14.5c2 2 5 2 7 0"/><circle cx="9" cy="10" r=".8" fill="currentColor"/><circle cx="15" cy="10" r=".8" fill="currentColor"/></svg></div><h4>Дитячий прийом</h4><p>Без страху і поспіху.</p></div><div class="svc"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 15c1-3 3-5 5-5s4 2 5 5M12 10V7"/></svg></div><h4>ОПТГ і ТРГ</h4><p>Знімки на місці.</p></div></div>
+    </div>
+  </section>
+
+  <section class="kids" id="feature">
+    <div class="wrap">
+      <div>
+        <span class="eyebrow">Ціни</span>
+        <h2>Ціни відкрито, без сюрпризів</h2>
+        <p class="sub">Основні ціни на сайті, щоб пацієнт знав вартість ще до дзвінка.</p>
+        <div class="list"><div class="li"><i>✓</i><div>Консультація і діагностика перед будь-яким лікуванням</div></div><div class="li"><i>✓</i><div>Брекети можна оплачувати частинами</div></div><div class="li"><i>✓</i><div>Коронку на імплант підбираємо під ваш бюджет</div></div></div>
+      </div>
+      <div><table class="price"><tr><td>Консультація ортодонта</td><td>500 грн</td></tr><tr><td>Діагностичний етап</td><td>1 400 грн</td></tr><tr><td>Знімки ОПТГ / ТРГ</td><td>600 грн</td></tr><tr><td>Самолігуюча брекет-система, 1 щелепа</td><td>21 500 грн</td></tr><tr><td>Встановлення імпланта</td><td>12 500 грн</td></tr></table><p class="note">Ціни взято з вашого Instagram, легко оновити.</p></div>
+    </div>
+  </section>
+
+  <section id="reviews">
+    <div class="wrap">
+      <div class="reviews">
+        <div class="big"><b>4,8</b><div><span class="stars">★★★★★</span><span>17 відгуків пацієнтів у Google</span></div></div>
+        <a class="btn sec" href="https://www.google.com/maps/search/?api=1&query=Dental+Health+%D0%A0%D0%B8%D1%85%D0%BB%D1%96%D0%BA%D0%B0+13+%D0%96%D0%B8%D1%82%D0%BE%D0%BC%D0%B8%D1%80" target="_blank" rel="noopener">Читати відгуки в Google →</a>
+      </div>
+      <div class="steps">
+        <div class="step"><span class="n">01</span><h4>Дзвінок або повідомлення</h4><p>Підбираємо зручний день і час.</p></div>
+        <div class="step"><span class="n">02</span><h4>Огляд і план лікування</h4><p>Пояснюємо, що потрібно зробити, і називаємо ціну.</p></div>
+        <div class="step"><span class="n">03</span><h4>Лікування</h4><p>Працюємо в комфортному для вас темпі.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contacts">
+    <div class="wrap">
+      <span class="eyebrow">Контакти</span>
+      <h2>Приймаємо за попереднім записом</h2>
+      <div class="contacts">
+        <div class="box">
+          <div class="row"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg><div><small>Адреса</small>вул. Євгена Рихліка, 13, Житомир</div></div>
+          <div class="row"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg><div><small>Телефон</small><a href="tel:+380770174770">077 017 47 70</a></div></div>
+          <div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg><div><small>Instagram</small><a href="https://instagram.com/dental_health_dh" target="_blank" rel="noopener">@dental_health_dh</a></div></div>
+        </div>
+        <div class="box"><table class="hrs"><tr class=""><td>Понеділок</td><td>09:00–19:00</td></tr><tr class=""><td>Вівторок</td><td>09:00–19:00</td></tr><tr class=""><td>Середа</td><td>09:00–19:00</td></tr><tr class=""><td>Четвер</td><td>09:00–19:00</td></tr><tr class=""><td>П'ятниця</td><td>09:00–19:00</td></tr><tr class=""><td>Субота</td><td>09:00–15:00</td></tr><tr class="off"><td>Неділя</td><td>вихідний</td></tr></table></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap">© 2026 Dental Health, Житомир</div></footer>
+
+<div class="mbar">
+  <a class="btn pri" href="tel:+380770174770">Зателефонувати</a>
+  <a class="btn sec" href="https://instagram.com/dental_health_dh" target="_blank" rel="noopener">Instagram</a>
+</div>
+</body>
+</html>
